@@ -29,7 +29,7 @@
 | Project | Role | What it is |
 |---|---|---|
 | **[LifeMaxxing](https://lifemaxxing.expo.app)** | Creator | Gamified productivity app (iOS, Android & Web) with server-side scoring, Postgres Row Level Security, and automated DB security tests |
-| **[Lery API](https://github.com/rgrsant/lery)** | Creator | TV show review backend exposing the same business rules through both **REST** and **GraphQL** |
+| **[Lery](https://github.com/rgrsant/lery)** | Creator | Full-stack web app to track, organize, and review TV shows (TVmaze catalog, episode tracking, watchlist, release radar & custom Top 4 profile) with a React 19 front-end and a layered Node.js back-end serving both **REST** and **GraphQL** over Supabase |
 | **[QuietFlow](https://github.com/cemendes/QuietFlow)** | Contributor | Local-first Markdown task & note manager — added Cypress E2E tests, PT-BR translation, and separate Notes/Tasks views |
 | **[Portfolio](https://rgrsant.github.io)** | Creator | Statically prerendered personal site with an AssemblyScript WebAssembly background animation |
 
